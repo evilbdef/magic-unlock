@@ -1,0 +1,32 @@
+# Xcode
+#
+build/
+DerivedData/
+*.xcodeproj/
+*.xcworkspace/
+!Package.swift
+
+# Swift Package Manager
+#
+.build/
+.swiftpm/
+
+# macOS
+#
+.DS_Store
+*.swp
+*.lock
+
+# User specific files
+#
+xcuserdata/
+
+# Package dependencies
+#
+/Packages
+/Package.resolved
+
+# Local configurations
+#
+.env
+*.user
